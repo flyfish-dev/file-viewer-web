@@ -1,0 +1,11 @@
+{
+  "name": "@file-viewer/renderer-archive",
+  "version": "3.3.4",
+  "license": "Apache-2.0",
+  "scopeChain": null,
+  "dependencies": {
+    "@file-viewer/core": "3.3.4",
+    "jszip": "3.10.2",
+    "libarchive.js": "^2.0.2"
+  }
+}

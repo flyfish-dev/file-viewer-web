@@ -1,6 +1,6 @@
 {
-  "name": "@file-viewer/web",
-  "version": "3.3.3",
+  "name": "file-viewer-copy-assets",
+  "version": "3.2.0",
   "kind": "viewer-assets",
   "assets": "flyfish-viewer-assets.json"
 }

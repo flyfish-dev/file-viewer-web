@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-31T04:42:38.240Z",
+  "generatedAt": "2026-10-30T16:27:47.106Z",
   "rendererAssetManifests": [
     {
       "rendererId": "chm",
@@ -1387,7 +1387,7 @@
   ],
   "validation": {
     "valid": true,
-    "checkedAt": "2026-10-31T04:42:38.240Z",
+    "checkedAt": "2026-10-30T16:27:47.106Z",
     "assets": [
       {
         "id": "chm-worker",
@@ -1468,26 +1468,6 @@
         "relativePath": "wasm/model/LICENSE.occt-import-js.txt",
         "exists": true,
         "description": "occt-import-js license notice distributed with the browser geometry kernel."
-      },
-      {
-        "id": "model-occt-wasm-OCCT_LGPL_EXCEPTION.txt",
-        "rendererId": "model",
-        "kind": "file",
-        "target": "public",
-        "required": true,
-        "relativePath": "wasm/model/OCCT_LGPL_EXCEPTION.txt",
-        "exists": true,
-        "description": "Complete original native license materials and public corresponding source notice."
-      },
-      {
-        "id": "model-occt-wasm-CORRESPONDING_SOURCE_NOTICE.txt",
-        "rendererId": "model",
-        "kind": "file",
-        "target": "public",
-        "required": true,
-        "relativePath": "wasm/model/CORRESPONDING_SOURCE_NOTICE.txt",
-        "exists": true,
-        "description": "Complete original native license materials and public corresponding source notice."
       },
       {
         "id": "drawio-viewer-script",
@@ -1860,16 +1840,6 @@
         "description": "Optional Spreadsheet worker for off-main-thread styled-exceljs workbook parsing."
       },
       {
-        "id": "spreadsheet-worker-licenses",
-        "rendererId": "spreadsheet-openxml",
-        "kind": "directory",
-        "target": "public",
-        "required": false,
-        "relativePath": "vendor/xlsx/licenses/",
-        "exists": true,
-        "description": "Complete original third-party licenses distributed with this runtime."
-      },
-      {
         "id": "apple-pages-iwork-worker",
         "rendererId": "apple-pages",
         "kind": "worker",
@@ -1878,16 +1848,6 @@
         "relativePath": "vendor/iwork/iwork.worker.js",
         "exists": true,
         "description": "Module Worker for bounded ZIP, Snappy, IWA/Protobuf and iWork 09 XML/APXL parsing."
-      },
-      {
-        "id": "apple-pages-iwork-worker-licenses",
-        "rendererId": "apple-pages",
-        "kind": "directory",
-        "target": "public",
-        "required": true,
-        "relativePath": "vendor/iwork/licenses/",
-        "exists": true,
-        "description": "Complete original third-party licenses distributed with this runtime."
       },
       {
         "id": "apple-numbers-iwork-worker",
@@ -1900,16 +1860,6 @@
         "description": "Module Worker for bounded ZIP, Snappy, IWA/Protobuf and iWork 09 XML/APXL parsing."
       },
       {
-        "id": "apple-numbers-iwork-worker-licenses",
-        "rendererId": "apple-numbers",
-        "kind": "directory",
-        "target": "public",
-        "required": true,
-        "relativePath": "vendor/iwork/licenses/",
-        "exists": true,
-        "description": "Complete original third-party licenses distributed with this runtime."
-      },
-      {
         "id": "apple-keynote-iwork-worker",
         "rendererId": "apple-keynote",
         "kind": "worker",
@@ -1920,16 +1870,6 @@
         "description": "Module Worker for bounded ZIP, Snappy, IWA/Protobuf and iWork 09 XML/APXL parsing."
       },
       {
-        "id": "apple-keynote-iwork-worker-licenses",
-        "rendererId": "apple-keynote",
-        "kind": "directory",
-        "target": "public",
-        "required": true,
-        "relativePath": "vendor/iwork/licenses/",
-        "exists": true,
-        "description": "Complete original third-party licenses distributed with this runtime."
-      },
-      {
         "id": "hangul-worker",
         "rendererId": "office-hangul",
         "kind": "worker",
@@ -1938,16 +1878,6 @@
         "relativePath": "vendor/hangul/hangul.worker.js",
         "exists": true,
         "description": "Module Worker for bounded HWP v5 CFB and HWPX ZIP/XML parsing."
-      },
-      {
-        "id": "hangul-worker-licenses",
-        "rendererId": "office-hangul",
-        "kind": "directory",
-        "target": "public",
-        "required": true,
-        "relativePath": "vendor/hangul/licenses/",
-        "exists": true,
-        "description": "Complete original third-party licenses distributed with this runtime."
       },
       {
         "id": "wordperfect-worker",
@@ -2628,6 +2558,76 @@
         "relativePath": "wasm/data/sql-wasm.wasm",
         "exists": true,
         "description": "sql.js WebAssembly module copied to the public assets directory for SQLite previews."
+      },
+      {
+        "id": "model-occt-wasm-OCCT_LGPL_EXCEPTION.txt",
+        "rendererId": "model",
+        "kind": "file",
+        "target": "public",
+        "required": true,
+        "relativePath": "wasm/model/OCCT_LGPL_EXCEPTION.txt",
+        "exists": true,
+        "description": "Complete original native license materials and public corresponding source notice."
+      },
+      {
+        "id": "model-occt-wasm-CORRESPONDING_SOURCE_NOTICE.txt",
+        "rendererId": "model",
+        "kind": "file",
+        "target": "public",
+        "required": true,
+        "relativePath": "wasm/model/CORRESPONDING_SOURCE_NOTICE.txt",
+        "exists": true,
+        "description": "Complete original native license materials and public corresponding source notice."
+      },
+      {
+        "id": "spreadsheet-worker-licenses",
+        "rendererId": "spreadsheet-openxml",
+        "kind": "directory",
+        "target": "public",
+        "required": false,
+        "relativePath": "vendor/xlsx/licenses/",
+        "exists": true,
+        "description": "Complete original third-party licenses distributed with this runtime."
+      },
+      {
+        "id": "apple-pages-iwork-worker-licenses",
+        "rendererId": "apple-pages",
+        "kind": "directory",
+        "target": "public",
+        "required": true,
+        "relativePath": "vendor/iwork/licenses/",
+        "exists": true,
+        "description": "Complete original third-party licenses distributed with this runtime."
+      },
+      {
+        "id": "apple-numbers-iwork-worker-licenses",
+        "rendererId": "apple-numbers",
+        "kind": "directory",
+        "target": "public",
+        "required": true,
+        "relativePath": "vendor/iwork/licenses/",
+        "exists": true,
+        "description": "Complete original third-party licenses distributed with this runtime."
+      },
+      {
+        "id": "apple-keynote-iwork-worker-licenses",
+        "rendererId": "apple-keynote",
+        "kind": "directory",
+        "target": "public",
+        "required": true,
+        "relativePath": "vendor/iwork/licenses/",
+        "exists": true,
+        "description": "Complete original third-party licenses distributed with this runtime."
+      },
+      {
+        "id": "hangul-worker-licenses",
+        "rendererId": "office-hangul",
+        "kind": "directory",
+        "target": "public",
+        "required": true,
+        "relativePath": "vendor/hangul/licenses/",
+        "exists": true,
+        "description": "Complete original third-party licenses distributed with this runtime."
       },
       {
         "id": "data-sql-wasm-licenses",
