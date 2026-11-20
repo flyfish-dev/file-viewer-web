@@ -1,10 +1,10 @@
 {
   "name": "@file-viewer/renderer-pdf",
-  "version": "3.3.4",
+  "version": "3.3.5",
   "license": "Apache-2.0",
   "scopeChain": null,
   "dependencies": {
-    "@file-viewer/core": "3.3.4",
+    "@file-viewer/core": "3.3.5",
     "@fontsource-variable/noto-sans-sc": "5.3.1"
   }
 }

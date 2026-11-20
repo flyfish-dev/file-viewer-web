@@ -1,6 +1,6 @@
 # Third-party notices
 
-This file records direct runtime dependencies and the complete reviewed source closure of the three Cornerstone 5.13.2 SDK build dependencies. All declared optional dependency edges are traversed. The five reviewed codec wrappers declare no runtime or optional dependencies, and this closure contains no Rollup build tools. The direct core closure retains its optional trusted-types declarations. The browser SDK is compiled into the ordinary npm package; consumers do not need application security overrides. Exact source versions, SPDX expressions, repositories, and upstream license/notice filenames are in `THIRD_PARTY_LICENSES.json`. Actual bundled inputs, output hashes, and decoder WASM hashes are recorded in `dist/bundled-runtime.json`; complete JavaScript license texts are retained in `dist/THIRD_PARTY_LICENSES.txt`.
+This file records direct runtime dependencies and the complete reviewed source closure of the three Cornerstone 5.18.1 SDK build dependencies. All declared optional dependency edges are traversed. The five reviewed codec wrappers declare no runtime or optional dependencies, and this closure contains no Rollup build tools. The direct core closure retains its optional trusted-types declarations. The browser SDK is compiled into the ordinary npm package; consumers do not need application security overrides. Exact source versions, SPDX expressions, repositories, and upstream license/notice filenames are in `THIRD_PARTY_LICENSES.json`. Actual bundled inputs, output hashes, and decoder WASM hashes are recorded in `dist/bundled-runtime.json`; complete JavaScript license texts are retained in `dist/THIRD_PARTY_LICENSES.txt`.
 
 The DICOM renderer is not part of any standard/full package or preset. The bundled Cornerstone implementation is installed only when this capability is selected and loaded only when a DICOM file is opened. Source-closure entries are an attribution inventory; unused build dependencies are not necessarily present in the runtime bundle.
 
@@ -31,7 +31,7 @@ The official libjpeg-turbo-8bit 1.2.7, OpenJPEG 1.3.6 and libjxl 1.1.1 tarballs 
 
 **libjpeg-turbo attribution:** This software is based in part on the work of the Independent JPEG Group.
 
-The full exact-source SDK MIT text is retained for core, metadata and utils 5.13.2, whose tarballs omit it. Their separate registry and verified publisher-build commits and complete official file inventories are recorded in `PROVENANCE.json`; normal builds check these bytes and include the unmodified license text in bundle notices.
+The full exact-source SDK MIT text is retained for core, metadata and utils 5.18.1, whose tarballs omit it. Their separate registry and verified publisher-build commits and complete official file inventories are recorded in `PROVENANCE.json`; normal builds check these bytes and include the unmodified license text in bundle notices.
 
 The complete libjpeg-turbo `LICENSE.md` and unmodified `README.ijg` are shipped with the package, together with the exact CharLS, OpenJPEG, and OpenJPH license texts. The additional JPEG XL component ships its LICENSE, PATENTS and AUTHORS along with the exact linked Brotli MIT, Highway Apache-2.0 (both dual-license texts retained) and skcms BSD-3-Clause texts. The native components use BSD-style, MIT, Apache-2.0, IJG and zlib terms; none is LGPL or strong copyleft.
 
@@ -51,7 +51,7 @@ None of the Apache-2.0 dependencies in this closure publishes a top-level `NOTIC
 
 ### Apache-2.0
 
-- `baseline-browser-mapping@2.11.19` — https://github.com/web-platform-dx/baseline-browser-mapping
+- `baseline-browser-mapping@2.11.33` — https://github.com/web-platform-dx/baseline-browser-mapping
 - `comlink@4.4.2` — https://github.com/GoogleChromeLabs/comlink
 - `dompurify@3.4.17` — https://github.com/cure53/DOMPurify
 - `typescript@6.0.3` — https://github.com/microsoft/TypeScript
@@ -66,7 +66,7 @@ None of the Apache-2.0 dependencies in this closure publishes a top-level `NOTIC
 
 ### CC-BY-4.0
 
-- `caniuse-lite@1.0.30001810` — https://github.com/browserslist/caniuse-lite
+- `caniuse-lite@1.0.30001819` — https://github.com/browserslist/caniuse-lite
 
 ### ISC
 
@@ -79,7 +79,7 @@ None of the Apache-2.0 dependencies in this closure publishes a top-level `NOTIC
 - `d3-scale@4.0.2` — https://github.com/d3/d3-scale
 - `d3-time@3.1.0` — https://github.com/d3/d3-time
 - `d3-time-format@4.1.0` — https://github.com/d3/d3-time-format
-- `electron-to-chromium@1.5.414` — https://github.com/Kilian/electron-to-chromium
+- `electron-to-chromium@1.5.451` — https://github.com/Kilian/electron-to-chromium
 - `fs.realpath@1.0.0` — https://github.com/isaacs/fs.realpath
 - `glob@7.2.3` — https://github.com/isaacs/node-glob
 - `inflight@1.0.6` — https://github.com/npm/inflight
@@ -97,11 +97,11 @@ None of the Apache-2.0 dependencies in this closure publishes a top-level `NOTIC
 - `@cornerstonejs/codec-charls@1.2.7` — https://github.com/cornerstonejs/codecs
 - `@cornerstonejs/codec-openjpeg@1.3.6` — https://github.com/cornerstonejs/codecs
 - `@cornerstonejs/codec-openjph@2.4.11` — https://github.com/cornerstonejs/codecs
-- `@cornerstonejs/core@5.13.2` — https://github.com/cornerstonejs/cornerstone3D
-- `@cornerstonejs/dicom-image-loader@5.13.2` — https://github.com/cornerstonejs/cornerstone3D
+- `@cornerstonejs/core@5.18.1` — https://github.com/cornerstonejs/cornerstone3D
+- `@cornerstonejs/dicom-image-loader@5.18.1` — https://github.com/cornerstonejs/cornerstone3D
 - `@cornerstonejs/jpeg-lossless-decoder-js@2.2.1` — https://github.com/cornerstonejs/JPEGLosslessDecoderJS
-- `@cornerstonejs/metadata@5.13.2` — https://github.com/cornerstonejs/cornerstone3D
-- `@cornerstonejs/utils@5.13.2` — https://github.com/cornerstonejs/cornerstone3D
+- `@cornerstonejs/metadata@5.18.1` — https://github.com/cornerstonejs/cornerstone3D
+- `@cornerstonejs/utils@5.18.1` — https://github.com/cornerstonejs/cornerstone3D
 - `@oozcitak/dom@2.0.2` — https://github.com/oozcitak/dom
 - `@oozcitak/infra@2.0.2` — https://github.com/oozcitak/infra
 - `@oozcitak/url@3.0.0` — https://github.com/oozcitak/url
@@ -109,13 +109,13 @@ None of the Apache-2.0 dependencies in this closure publishes a top-level `NOTIC
 - `@types/trusted-types@2.0.7` (optional) — https://github.com/DefinitelyTyped/DefinitelyTyped
 - `@types/webxr@0.5.5` — https://github.com/DefinitelyTyped/DefinitelyTyped
 - `adm-zip@0.6.1` — https://github.com/cthackers/adm-zip
-- `autoprefixer@10.5.4` — https://github.com/postcss/autoprefixer
+- `autoprefixer@10.6.1` — https://github.com/postcss/autoprefixer
 - `balanced-match@1.0.0` — https://github.com/juliangruber/balanced-match
 - `brace-expansion@1.1.21` — https://github.com/juliangruber/brace-expansion
 - `browserslist@4.28.7` — https://github.com/browserslist/browserslist
 - `commander@9.2.0` — https://github.com/tj/commander.js
 - `concat-map@0.0.1` — https://github.com/substack/node-concat-map
-- `core-js-pure@3.50.0` — https://github.com/zloirock/core-js
+- `core-js-pure@3.51.0` — https://github.com/zloirock/core-js
 - `dcmjs@0.52.0` — https://github.com/dcmjs-org/dcmjs
 - `dicom-parser@1.8.21` — https://github.com/cornerstonejs/dicomParser
 - `es-errors@1.3.0` — https://github.com/ljharb/es-errors
@@ -131,22 +131,22 @@ None of the Apache-2.0 dependencies in this closure publishes a top-level `NOTIC
 - `interpret@1.4.0` — https://github.com/gulpjs/interpret
 - `iota-array@1.0.0` — https://github.com/mikolalysenko/iota-array
 - `is-buffer@1.1.6` — https://github.com/feross/is-buffer
-- `is-core-module@2.16.2` — https://github.com/inspect-js/is-core-module
+- `is-core-module@2.17.0` — https://github.com/inspect-js/is-core-module
 - `js-yaml@4.3.2` — https://github.com/nodeca/js-yaml
 - `lodash.clonedeep@4.5.0` — https://github.com/lodash/lodash
 - `loglevel@1.9.2` — https://github.com/pimterry/loglevel
 - `nanoid@3.3.18` — https://github.com/ai/nanoid
 - `ndarray@1.0.19` — https://github.com/mikolalysenko/ndarray
-- `node-releases@2.0.53` — https://github.com/chicoxyzzy/node-releases
+- `node-releases@2.0.58` — https://github.com/chicoxyzzy/node-releases
 - `path-is-absolute@1.0.1` — https://github.com/sindresorhus/path-is-absolute
 - `path-parse@1.0.7` — https://github.com/jbgutierrez/path-parse
-- `postcss@8.5.31` — https://github.com/postcss/postcss
+- `postcss@8.5.32` — https://github.com/postcss/postcss
 - `postcss-value-parser@4.2.0` — https://github.com/TrySound/postcss-value-parser
 - `rechoir@0.6.2` — https://github.com/tkellen/node-rechoir
-- `resolve@1.22.12` — https://github.com/browserify/resolve
+- `resolve@1.22.13` — https://github.com/browserify/resolve
 - `seedrandom@3.0.5` — https://github.com/davidbau/seedrandom
 - `supports-preserve-symlinks-flag@1.0.0` — https://github.com/inspect-js/node-supports-preserve-symlinks-flag
-- `update-browserslist-db@1.3.1` — https://github.com/browserslist/update-db
+- `update-browserslist-db@1.3.4` — https://github.com/browserslist/update-db
 - `utif@3.1.0` — https://github.com/photopea/UTIF.js
 - `uuid@11.1.1` — https://github.com/uuidjs/uuid
 - `webworker-promise@0.5.0` — https://github.com/kwolfy/webworker-promise
