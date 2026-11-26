@@ -1,11 +1,11 @@
 {
   "name": "@file-viewer/renderer-design",
-  "version": "3.3.6",
+  "version": "3.3.7",
   "license": "Apache-2.0",
   "scopeChain": null,
   "dependencies": {
-    "@file-viewer/core": "3.3.6",
-    "@file-viewer/renderer-data": "3.3.6",
+    "@file-viewer/core": "3.3.7",
+    "@file-viewer/renderer-data": "3.3.7",
     "@paged-media/introspect-wasm": "0.73.4",
     "@webtoon/psd": "0.4.0",
     "@xmldom/xmldom": "0.9.12",

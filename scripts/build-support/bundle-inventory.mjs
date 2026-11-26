@@ -60,7 +60,7 @@ export async function writeBundleInventory(inputs, output, { base = process.cwd(
   }
   const receipt = {
     schemaVersion: 1, purpose: 'private-actual-bundle-input-evidence',
-    sourceLockSha256: "3c209c03f7bcf1f4907613cfdd4404af79940794e3c4b5ff22372662fceffa8f",
+    sourceLockSha256: "940e9daea7b41ef72ac7b94ded33135042c82683dfd685d151906127a62a1329",
     packages: [...packages.values()].sort((a,b) => a.name.localeCompare(b.name) || a.version.localeCompare(b.version)), files, virtualInputs,
   }
   await mkdir(dirname(output), { recursive: true })
