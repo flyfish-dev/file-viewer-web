@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "profile": "public-source-3.4.0-v1",
-  "publicHead": "9b2e86798a092ecf97e7eef38d2c946109c273be",
+  "profile": "public-source-3.4.1-v1",
+  "publicHead": "76f862c2e096329629da365fe7bc9b0ac6eb6c6c",
   "proposalSha256": "1494f5b304c8717e234d330bc7dbae6aed6916c3f43c1d292688afb3d5b317fb",
   "generatedHelpers": {
     "standalone-owner-require.mjs": {
