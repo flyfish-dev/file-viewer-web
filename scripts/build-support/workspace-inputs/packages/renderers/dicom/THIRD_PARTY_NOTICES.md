@@ -10,7 +10,7 @@ The DICOM renderer is not part of any standard/full package or preset. The bundl
 `pako@1.0.11`, `pako@2.1.0`, `pako@2.2.0` contain zlib-derived code by Jean-loup Gailly and Mark Adler under `(MIT AND Zlib)`; their installed source retains the zlib notices and license terms.
 - `spark-md5@3.0.2` is available under `(WTFPL OR MIT)` as declared by the package. Its installed package retains the upstream license file.
 - `argparse@2.0.1` is licensed under Python-2.0 and retains the complete Python Software Foundation license in its installed `LICENSE` file.
-`dompurify@3.5.1` is dual-licensed as `(MPL-2.0 OR Apache-2.0)`. File Viewer elects Apache-2.0, and the installed `LICENSE` file retains the complete Apache-2.0 text.
+`dompurify@3.5.2` is dual-licensed as `(MPL-2.0 OR Apache-2.0)`. File Viewer elects Apache-2.0, and the installed `LICENSE` file retains the complete Apache-2.0 text.
 
 ### Native libraries statically linked into codec WebAssembly
 
@@ -53,7 +53,7 @@ None of the Apache-2.0 dependencies in this closure publishes a top-level `NOTIC
 
 - `baseline-browser-mapping@2.11.33` — https://github.com/web-platform-dx/baseline-browser-mapping
 - `comlink@4.4.2` — https://github.com/GoogleChromeLabs/comlink
-- `dompurify@3.5.1` — https://github.com/cure53/DOMPurify
+- `dompurify@3.5.2` — https://github.com/cure53/DOMPurify
 - `human-signals@2.1.0` — https://github.com/ehmicky/human-signals
 - `typescript@6.0.3` — https://github.com/microsoft/TypeScript
 
@@ -145,14 +145,14 @@ None of the Apache-2.0 dependencies in this closure publishes a top-level `NOTIC
 - `merge2@1.4.1` — https://github.com/teambition/merge2
 - `micromatch@4.0.8` — https://github.com/micromatch/micromatch
 - `mimic-fn@2.1.0` — https://github.com/sindresorhus/mimic-fn
-- `nanoid@3.3.18` — https://github.com/ai/nanoid
+- `nanoid@3.3.20` — https://github.com/ai/nanoid
 - `ndarray@1.0.19` — https://github.com/mikolalysenko/ndarray
 - `node-releases@2.0.58` — https://github.com/chicoxyzzy/node-releases
 - `npm-run-path@4.0.1` — https://github.com/sindresorhus/npm-run-path
 - `onetime@5.1.2` — https://github.com/sindresorhus/onetime
 - `path-key@3.1.1` — https://github.com/sindresorhus/path-key
 - `picomatch@2.3.2` — https://github.com/micromatch/picomatch
-- `postcss@8.5.34` — https://github.com/postcss/postcss
+- `postcss@8.5.35` — https://github.com/postcss/postcss
 - `postcss-value-parser@4.2.0` — https://github.com/TrySound/postcss-value-parser
 - `queue-microtask@1.2.3` — https://github.com/feross/queue-microtask
 - `reusify@1.1.0` — https://github.com/mcollina/reusify

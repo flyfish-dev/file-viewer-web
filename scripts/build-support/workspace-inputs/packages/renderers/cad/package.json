@@ -1,10 +1,10 @@
 {
   "name": "@file-viewer/renderer-cad",
-  "version": "3.4.2",
+  "version": "3.4.4",
   "license": "Apache-2.0",
   "scopeChain": null,
   "dependencies": {
-    "@file-viewer/core": "3.4.2",
-    "@flyfish-dev/cad-viewer": "0.8.5"
+    "@file-viewer/core": "3.4.4",
+    "@flyfish-dev/cad-viewer": "0.8.6"
   }
 }
